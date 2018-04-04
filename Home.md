@@ -13,7 +13,7 @@ An advanced variant of the vanilla piston that can push and pull a wide variety 
 * Frame Teleporter
 
 In order to function, they need:
-1. An energy source that is not redstone (e.g. RF power, Thermal power, or any form of custom energy from another mods) 
+1. An energy source that is not redstone (e.g. RF power, Thermal power, or any form of custom energy from another mod) 
 1. A redstone signal and;
 1. A block update (e.g. redstone signal, new block position)
 
