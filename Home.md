@@ -21,7 +21,7 @@ In order to function, they need:
 ### Frames
 These blocks can connect together and 'stick' to adjacent blocks. When a frame is pushed/pulled, the entire structure it is connected with is pushed, provided there is no obstacle blocking the way.
 
-* [Frame Block|frame block]
+* [[Frame Block|Frame-Block]]
 
 ### Wrenches
 Wrenches have several main functions. 
