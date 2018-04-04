@@ -1,4 +1,3 @@
-# Frame Block
 Allows for more than one block to be moved by a single pusher/puller. This is done by attaching a frame block's 'open' side to the colored side of a pusher/puller, then attaching any non-entity block to the other available open sides.
 
 'Closing' a side means that a block attached to the closed side will **not** be moved by the pusher/puller.
