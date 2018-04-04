@@ -30,4 +30,4 @@
 * [Funky Locomotion's CurseForge Project Page](https://minecraft.curseforge.com/projects/funky-locomotion)
 * [Mod Spotlight Funky Locomotion by direworlf20](https://www.youtube.com/watch?v=egR01_eILXw)
 * [What Does The Frame Projector Do @ Reddit/feedthebeast](https://www.reddit.com/r/feedthebeast/comments/5uq3nt/what_does_the_frame_projector_do_in_funky/)
-* [What Does The Frame Projector Do @ Reddit/feedthebeast](https://www.reddit.com/r/feedthebeast/comments/5uq3nt/what_does_the_frame_projector_do_in_funky/)
+* [What Does The Frame Booster Do @ Reddit/feedthebeast](https://www.reddit.com/r/feedthebeast/comments/3z4b4u/funky_locomotion_what_does_the_frame_booster_do/)
