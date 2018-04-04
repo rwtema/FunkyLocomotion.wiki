@@ -1,5 +1,8 @@
 #Welcome to the FunkyLocomotion wiki!
 
+![](https://i.imgur.com/kCHMow3m.png)
+
+
 ## Available Blocks as of v 1.1.0
 
 ### Pusher/Pullers
@@ -18,10 +21,14 @@ In order to function, they need:
 1. A block update (e.g. redstone signal, new block position)
 
 
+***
+
 ### Frames
 These blocks can connect together and 'stick' to adjacent blocks. When a frame is pushed/pulled, the entire structure it is connected with is pushed, provided there is no obstacle blocking the way.
 
 * [[Frame Block|Frame-Block]]
+
+***
 
 ### Wrenches
 Wrenches have several main functions. 
@@ -31,13 +38,20 @@ Frames: Allows you to choose which sides are "open" or "closed".
 * iWrench
 * Wrench Hammer
 
+***
+
 ### Super Frame
 * Super Frame Edge
 * Super Frame Corner
 
+
+***
+
 ## Blocks from previous versions (status unknown)
 * Cover Frames
 * Hollow Frames
+
+***
 
 ## Sources
 * [Funky Locomotion's CurseForge Project Page](https://minecraft.curseforge.com/projects/funky-locomotion)
