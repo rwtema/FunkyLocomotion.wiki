@@ -13,7 +13,7 @@ An advanced variant of the vanilla piston that can push and pull a wide variety 
 * Frame Pusher
 * Frame Puller
 * Frame Slider
-* Frame Teleporter
+* [[Frame Teleporter|Frame-Teleporter]]
 
 In order to function, they need:
 1. An RF energy source as normal redstone power will not power it up. (Some mods which can generate RF: RFTools, Extra Utilities, Thermal Expansion, etc.)
