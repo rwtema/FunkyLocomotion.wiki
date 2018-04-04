@@ -17,7 +17,7 @@ The frame teleporters will only work if paired, and crafting a teleporter will g
 You can have the teleporters face different directions (e.g. one facing top, and the other facing west) as long as there are no obstructions or issues, such as where the frame would 'stick' to one side of the ground it would be teleported to. Close the side of the frame that would lie on the ground, and the teleportation should work.
 
 # How to activate the teleporters
-To activate, use a redstone signal on the teleporter connected to the blocks you want to move. Using a redstone signal on the teleporter without the blocks **will not** teleport activate the teleportation process.
+To activate, use a redstone signal on the teleporter connected to the blocks you want to move. Using a redstone signal on the teleporter without the blocks **will not** activate the teleportation process.
 
 # Recipe
 ![](https://i.imgur.com/WbH5iQHm.png)
