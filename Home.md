@@ -2,7 +2,9 @@
 
 ## Available Blocks as of v 1.1.0
 
-### Frames
+### Pusher/Pullers
+An advanced variant of the vanilla piston that can push and pull a wide variety of blocks that the regular piston can't (including tile entities, 'heavy blocks' such as obsidian and 'soft blocks' such as torches and dust). 
+
 * Frame Booster
 * Frame Projector
 * Frame Pusher
@@ -10,10 +12,22 @@
 * Frame Slider
 * Frame Teleporter
 
-### Frame Block
+In order to function, they need:
+1. An energy source that is not redstone (e.g. RF power, Thermal power, or any form of custom energy from another mods) 
+1. A redstone signal and;
+1. A block update (e.g. redstone signal, new block position)
+
+
+
+### Frames
+These blocks can connect together and 'stick' to adjacent blocks. When a frame is pushed/pulled, the entire structure it is connected with is pushed, provided there is no obstacle blocking the way.
+
 * Frame Block
 
 ### Wrenches
+Wrenches have several main functions. 
+Pusher/Pullers: Allows you to adjust the coloured side of the pusher/pullers and the direction of the Frame Slider.
+Frames: Allows you to choose which sides are "open" or "closed".
 * Wrench
 * iWrench
 * Wrench Hammer
