@@ -18,11 +18,10 @@ In order to function, they need:
 1. A block update (e.g. redstone signal, new block position)
 
 
-
 ### Frames
 These blocks can connect together and 'stick' to adjacent blocks. When a frame is pushed/pulled, the entire structure it is connected with is pushed, provided there is no obstacle blocking the way.
 
-* Frame Block
+* [Frame Block|frame block]
 
 ### Wrenches
 Wrenches have several main functions. 
