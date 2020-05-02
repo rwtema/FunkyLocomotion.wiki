@@ -3,7 +3,7 @@
 ![](https://i.imgur.com/kCHMow3m.png)
 
 
-## Available Blocks as of v 1.1.0
+## Available Blocks as of v 1.1.2
 
 ### Pusher/Pullers
 An advanced variant of the vanilla piston that can push and pull a wide variety of blocks that the regular piston can't (including tile entities, 'heavy blocks' such as obsidian and 'soft blocks' such as torches and dust). 
