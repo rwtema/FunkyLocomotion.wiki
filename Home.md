@@ -43,7 +43,7 @@ Wrenches have several main functions.
 
 ***
 
-### Super Frame
+### [[Super Frame|Super-Frames]]
 * Super Frame Edge
 * Super Frame Corner
 
