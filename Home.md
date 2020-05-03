@@ -43,9 +43,9 @@ Wrenches have several main functions.
 
 ***
 
-### [[Super Frames|Super-Frames]]
-* Super Frame Edge
-* Super Frame Corner
+### [[Super-Frames|Super-Frames]]
+* Super-Frame Edge
+* Super-Frame Corner
 
 
 ***
