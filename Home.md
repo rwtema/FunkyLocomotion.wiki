@@ -33,9 +33,9 @@ These blocks can connect together and 'stick' to adjacent blocks. When a frame i
 ### Wrenches
 Wrenches have several main functions. 
 
-* **Pusher/Pullers:** Allows you to adjust the coloured side of the pusher/pullers (Right-Click)
-    * Additionally, when used on the **Frame Slider**, (Shift + Right-Click) may also be used to adjust its direction independent of its coloured face. 
-* **Frames:** Allows you to choose which sides are "open" or "closed".
+1. **Pusher/Pullers:** Allows you to adjust the coloured side of the pusher/pullers (Right-Click)
+    * When used on the **Frame Slider**, (Shift + Right-Click) will adjust the slider's movement direction independent of its coloured face. 
+1. **Frames:** Allows you to choose which sides are "open" or "closed".
 
 * Wrench
 * iWrench
