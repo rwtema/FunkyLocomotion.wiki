@@ -6,7 +6,8 @@ _By constructing a cubic frame with Super-Frame Edge blocks at its edges, and Su
 
 ## Super-Frame Components
 
-Super-Frames are composed of both **Super-Frame Edge** blocks, and **Super-Frame Corner** blocks arranged in a cuboid as above. In order to function, each Corner of the cuboid must be connected to exactly 3 other Corner blocks via interceding Edge blocks. As such, the frame is restricted to a cuboid shape, meaning it is not required to be exactly cubical.
+Super-Frames are composed of both **Super-Frame Edge** blocks, and **Super-Frame Corner** blocks arranged in a cuboid as above. In order to function, each Corner of the cuboid must be connected to exactly 3 other Corner blocks via interceding Edge blocks. A minimum of 1 Edge block is required between each corner, making the minimum dimensions of a Super-Frame (3x3x3). 
+By these restrictions, the frame is restricted to a cuboid shape (It is not required to be exactly cubical).
 
 </div><img style="float:left" src="https://i.imgur.com/v5OXCd9.png?1"/>
 
