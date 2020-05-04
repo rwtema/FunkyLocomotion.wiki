@@ -33,9 +33,9 @@ These blocks can connect together and 'stick' to adjacent blocks. When a frame i
 ### Wrenches
 Wrenches have several main functions. 
 
-1. **Pusher/Pullers:** Allows you to adjust the coloured side of the pusher/pullers and the direction of the Frame Slider.
-1. **Frames:** Allows you to choose which sides are "open" or "closed".
-
+* **Pusher/Pullers:** Allows you to adjust the coloured side of the pusher/pullers (Right-Click)
+    * Additionally, when used on the **Frame Slider**, (Shift + Right-Click) may also be used to adjust its direction independent of its coloured face. 
+* **Frames:** Allows you to choose which sides are "open" or "closed".
 
 * Wrench
 * iWrench
@@ -52,7 +52,7 @@ Super-Frames are an advanced multi-block structure which allow large, non-contig
 
 ***
 
-## Unavailable blocks from previous versions (status unknown)
+### Unavailable blocks from previous versions (status unknown)
 * Cover Frames
 * Hollow Frames
 
