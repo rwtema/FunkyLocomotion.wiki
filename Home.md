@@ -44,6 +44,8 @@ Wrenches have several main functions.
 ***
 
 ### [[Super-Frames|Super-Frames]]
+Super-Frames are an advanced multi-block structure which allow large, non-contiguous areas to be moved without requiring adjacent frame blocks. 
+
 * Super-Frame Edge
 * Super-Frame Corner
 
