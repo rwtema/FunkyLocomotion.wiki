@@ -1,4 +1,4 @@
-#Welcome to the FunkyLocomotion wiki!
+# Welcome to the FunkyLocomotion wiki!
 
 ![](https://i.imgur.com/kCHMow3m.png)
 
