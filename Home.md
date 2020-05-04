@@ -52,7 +52,7 @@ Super-Frames are an advanced multi-block structure which allow large, non-contig
 
 ***
 
-## Blocks from previous versions (status unknown)
+## Unavailable blocks from previous versions (status unknown)
 * Cover Frames
 * Hollow Frames
 
