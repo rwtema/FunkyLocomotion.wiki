@@ -8,11 +8,11 @@
 ### Pusher/Pullers
 An advanced variant of the vanilla piston that can push and pull a wide variety of blocks that the regular piston can't (including tile entities, 'heavy blocks' such as obsidian and 'soft blocks' such as torches and dust). 
 
-* Frame Booster
-* Frame Projector
 * Frame Pusher
 * Frame Puller
 * Frame Slider
+* Frame Booster
+* Frame Projector
 * [[Frame Teleporter|Frame-Teleporter]]
 
 In order to function, they need:
